@@ -1,0 +1,41 @@
+
+11. ADDITIONAL PERMISSIONS FOR LIBRARY USE.
+
+   The following additional permissions apply to the Work when it is used
+   as a library:
+
+   (a) Definitions. "Library" means the Work. "Application" means any
+       work that makes use of an interface provided by the Library, but
+       which is not otherwise based on the Library. "Combined Work" means
+       a work produced by combining or linking an Application with the
+       Library.
+
+   (b) Combined Works. You may Convey a Combined Work under terms of your
+       choice, provided that you also comply, for the Library, with the
+       terms of this License, and provided that you:
+
+       (i)   give prominent notice with each copy of the Combined Work
+             that the Library is used in it and that the Library and its
+             use are covered by this License, and include a copy of this
+             License;
+
+       (ii)  Convey the Corresponding Source of the Library, including
+             any modifications, under this License; and
+
+       (iii) if the Combined Work links an Application with the Library,
+             Convey to the recipient, in a form suitable for relinking,
+             the minimal corresponding source for the Combined Work (the
+             Application's source or object code and the Library's Source
+             Form), so that the recipient can modify the Library and
+             relink to produce a modified Combined Work.
+
+   (c) The terms under which you Convey the Application must permit the
+       recipient to modify the Library and relink, and must not restrict
+       the recipient's rights in the Library under this License.
+
+   (d) Installation Information. If you Convey a Combined Work in, with,
+       or specifically for a User Product, the Corresponding Source you
+       Convey must include the Installation Information.
+
+   (e) An Application linked with the Library is not a Derivative Work of
+       the Library solely because of that linking.

@@ -1,0 +1,13 @@
+# robots.txt snippet — NoOpenAI (OpenAI)
+#
+# Blocks only the crawlers of: OpenAI
+# Every other crawler (including every other AI crawler) is unaffected.
+#
+# robots.txt only governs sites you operate yourself. It does not govern
+# GitHub-hosted repositories or other third-party platforms.
+
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: OAI-AdsBot
+Disallow: /

@@ -1,0 +1,15 @@
+
+11. NETWORK USE.
+
+   If You modify the Work, and You provide or make available the Work or
+   any Derivative Work to users interacting with it remotely through a
+   computer network, You must offer those users the Corresponding Source
+   of the Work or Derivative Work, without charge, by a means that gives
+   them access to download it. You must also make sure that the Work or
+   Derivative Work includes prominent notices of copyright ownership and
+   that the license under which it is provided is this License, including
+   Section 2.
+
+   This Section applies in addition to the other requirements of this
+   License and does not limit the rights of any recipient other than an
+   Excluded Party.

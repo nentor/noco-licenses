@@ -1,0 +1,30 @@
+This repository adapts the Excluded Parties clause and the general approach of
+the MIT + NO CLAUDE License (MITNC-1.0):
+
+    MIT + NO CLAUDE License (MITNC-1.0)
+    Copyright (c) 2026 The Shop
+    https://github.com/the-shop/mitnc
+
+The clause text in `clauses/` is a modified and extended version of Section 2
+of MITNC-1.0, used under the terms of that license. It has been changed to:
+cover OpenAI as well as Anthropic, PBC; make each lab's exclusion optional;
+list entities for each lab in separate files; and work as Section 2 (or an
+equivalent section) across several base licenses.
+
+The base license texts in `templates/` are based on the following licenses:
+
+    MIT License
+    ISC License
+    BSD 2-Clause and 3-Clause Licenses
+    Apache License, Version 2.0 (January 2004) — https://www.apache.org/licenses/LICENSE-2.0
+    Mozilla Public License, Version 2.0 — https://mozilla.org/MPL/2.0/
+    GNU General Public License, version 2 — https://www.gnu.org/licenses/old-licenses/gpl-2.0.html
+    GNU General Public License, version 3 — https://www.gnu.org/licenses/gpl-3.0.html
+    GNU Lesser General Public License, version 2.1 — https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html
+    GNU Lesser General Public License, version 3 — https://www.gnu.org/licenses/lgpl-3.0.html
+    GNU Affero General Public License, version 3 — https://www.gnu.org/licenses/agpl-3.0.html
+
+The Apache-2.0-, MPL-2.0-, and GNU-based variants are modified or rewritten
+licenses. They are not the original licenses and are not affiliated with or
+endorsed by the Apache Software Foundation, the Mozilla Foundation, or the
+Free Software Foundation.

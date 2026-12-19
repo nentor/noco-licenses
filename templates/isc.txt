@@ -1,0 +1,31 @@
+{{title}}
+SPDX-License-Identifier: {{spdx}}
+
+Copyright (c) {{year}} {{holder}}
+
+Permission to use, copy, modify, and/or distribute this software and
+associated documentation files (the "Work") for any purpose, with or
+without fee, is hereby granted to any person or entity EXCEPT any
+Excluded Party defined in Section 2 below, subject to the following
+conditions:
+
+1. NOTICE AND FLOW-DOWN.
+   The above copyright notice, this permission notice, and Section 2
+   (EXCLUDED PARTIES AND RESERVATION OF RIGHTS) shall be included in all
+   copies or substantial portions of the Work. Any redistribution,
+   sublicense, or derivative work (including trained weights, datasets,
+   or benchmarks derived from the Work) must remain subject to Section 2.
+   Any purported license or sublicense to an Excluded Party is void.
+
+2. EXCLUDED PARTIES AND RESERVATION OF RIGHTS.
+{{reservation}}
+
+3. DISCLAIMER.
+   THE WORK IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES
+   WITH REGARD TO THE WORK INCLUDING ALL IMPLIED WARRANTIES OF
+   MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE
+   FOR ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY
+   DAMAGES WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS,
+   WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS
+   ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE
+   OF THE WORK.

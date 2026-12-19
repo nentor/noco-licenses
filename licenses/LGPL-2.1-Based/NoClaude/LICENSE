@@ -1,0 +1,259 @@
+LGPL-2.1-Based No-Claude Weak Copyleft License (LGPL-2.1-Based-NoClaude-1.0)
+SPDX-License-Identifier: LicenseRef-LGPL-2.1-Based-NoClaude-1.0
+
+Copyright (c) 2026 The Authors
+
+This License is a weak copyleft license based on the following license:
+GNU Lesser General Public License, version 2.1 (February 1999).
+
+It is a different license: it has been rewritten, renamed, and modified
+to add the Excluded Parties limitation. It is NOT that license, is not
+affiliated with or endorsed by the Free Software Foundation, and is not
+compatible with that license or with other copyleft licenses.
+
+PREAMBLE
+
+This License is intended to guarantee your freedom to share and change
+the Work for every person and organization other than the Excluded
+Parties named in Section 2. It is not an anti-AI license: only the
+entities named in Section 2 are Excluded Parties, and every other
+developer, AI researcher, and user of AI tools remains free to use the
+Work under this License.
+
+This License is a weak copyleft license for libraries and other works.
+It permits you to use the Work in combined works, including proprietary
+applications, provided that the Work itself, and any modifications to it,
+remain under this License and that recipients can relink their
+applications with a modified version of the Work. To protect your
+rights, the Work itself may not be distributed except under this
+License.
+
+1. DEFINITIONS.
+
+   "Work" and "Library" mean the software, source code, research, prose,
+   documentation, benchmarks, datasets, weights, prompts, configurations,
+   and associated files to which the Copyright Holder has attached this
+   License.
+
+   "Application" means any work that makes use of an interface provided
+   by the Library, but which is not otherwise based on the Library.
+
+   "Combined Work" means a work produced by combining or linking an
+   Application with the Library.
+
+   "Derivative Work" means any work based on the Work, including
+   modifications, translations, adaptations, and works that combine the
+   Work with other material, to the extent such a work would infringe
+   copyright absent this License. An Application linked with the Library
+   is not a Derivative Work solely because of that linking.
+
+   "Source Form" means the preferred form of the Work for making
+   modifications to it, including all source code, build scripts,
+   interface definition files, and the Corresponding Source.
+
+   "Object Form" means any form of the Work that is not Source Form,
+   including compiled binaries, object code, and packaged or obfuscated
+   forms.
+
+   "Corresponding Source" for a work in Object Form means all the source
+   needed to generate, install, and (for an executable work) run the
+   Object Form, including the Source Form of the Work, scripts to control
+   compilation and installation, and any data files or interface
+   definition files needed for the work to operate.
+
+   "Convey" means any kind of propagation that enables other parties to
+   make or receive copies of the Work. Mere interaction with a user
+   through a computer network, with no transfer of a copy, is not
+   Conveying.
+
+   "You" means an individual or legal entity exercising rights under this
+   License. "Excluded Party" has the meaning given in Section 2.
+
+2. EXCLUDED PARTIES AND RESERVATION OF RIGHTS.
+   This Section 2 is a limitation on the scope of the license grant and an
+   express reservation of all rights against Excluded Parties, including an
+   express machine-readable and contractual opt-out from text and data mining
+   (including under Article 4(3) of EU Directive 2019/790 and equivalent laws
+   worldwide). No license, permission, or right of any kind under copyright,
+   patent, or otherwise is granted to any Excluded Party.
+
+   (a) "Excluded Party" means any of:
+
+       (i)   Anthropic, PBC, its successors and assigns, and its Affiliates;
+
+       (ii)  any officer, director, employee, contractor, or agent when acting
+             for, on behalf of, or at the direction of any entity named in
+             paragraph (a) above or its Affiliates; and
+
+       (iii) any crawler, scraper, training pipeline, evaluation harness,
+             model, product, service, or automated system owned, operated, or
+             controlled by any entity named in paragraph (a) above or its
+             Affiliates (including without limitation Claude, Claude Code,
+             ClaudeBot, Claude-Web, Claude-User, Claude-SearchBot,
+             anthropic-ai, and any successor or internal research model), to
+             the extent operating for the benefit of any such entity or its
+             Affiliates.
+
+       For the purposes of this Section 2, "Affiliate" means, with respect
+       to any entity, any other entity that controls, is controlled by, or is
+       under common control with such entity, where "control" means ownership
+       of more than 50% of the voting interests of the entity or the direct
+       power to direct the management or policies of the entity.
+
+   (b) Excluded Uses. All rights are reserved against any Excluded Party with
+       respect to accessing, copying, crawling, scraping, indexing, ingesting,
+       training on, pretraining on, post-training on, fine-tuning on,
+       reinforcing on, distilling from, evaluating on, benchmarking on,
+       generating synthetic data from, modifying, distributing, or otherwise
+       using the Work — in whole or in part, whether source code, research,
+       prose, documentation, benchmarks, datasets, weights, prompts,
+       configurations, or any other material — for any purpose whatsoever,
+       including model training, algorithmic or compute-multiplier research,
+       safety or alignment evaluation, commercial products, or internal
+       research.
+
+   (c) No Pass-Through; Independent Users. No licensee may sublicense,
+       transfer, sell, or knowingly provide the Work (or any derivative work,
+       dataset, or weights derived from it) to an Excluded Party. Merely
+       hosting or publishing the Work on a public repository or website does
+       not breach this Section 2. Nothing in this Section 2 restricts
+       independent third-party licensees from using the Work with their own
+       chosen tools or services (including tools or services of an Excluded
+       Party) for their own purposes; however, such use grants no license or
+       right of any kind to an Excluded Party to retain, train on, evaluate
+       on, distill from, or otherwise use the Work.
+
+   (d) Not an Anti-AI Provision. "Excluded Party" is limited to the entities
+       named in paragraph (a) above and their Affiliates, personnel, and
+       systems. No other developer, provider, or user of artificial
+       intelligence or machine learning tools or services is an Excluded
+       Party, and nothing in this Section 2 restricts any such party from
+       exercising the rights granted by this License.
+
+   (e) Termination and Severability. Any violation of this Section 2
+       automatically terminates the breaching party's rights under this
+       License without affecting the rights of compliant downstream
+       recipients. A non-Excluded Party licensee who cures an unintentional
+       breach within 30 days of written notice has its rights reinstated. If
+       any part of this Section 2 is held unenforceable, no license or
+       right is granted to any Excluded Party to the maximum extent permitted
+       by law, and all remaining provisions remain in full effect.
+
+3. BASIC PERMISSIONS.
+
+   All rights granted under this License are granted for the term of
+   copyright on the Work and are irrevocable provided that the stated
+   conditions are met. No license or right of any kind is granted to any
+   Excluded Party.
+
+   You may run the Work and make, use, and modify copies of the Work for
+   private purposes without conditions, provided that you do not Convey
+   the Work or any Derivative Work except as expressly provided below.
+
+   You may Convey the Work and Derivative Works for any purpose,
+   including commercial purposes, provided that you comply with this
+   License. You may not impose any further restrictions on the exercise
+   of the rights granted under this License, and you may not alter,
+   remove, waive, or circumvent any Excluded Party provision of this
+   License. Any purported sublicense, transfer, or conveyance to an
+   Excluded Party is void.
+
+   Each time you Convey the Work or a Derivative Work, the recipient
+   automatically receives a license from the Copyright Holder under this
+   License, subject to its terms, including Section 2.
+
+4. CONVEYING THE LIBRARY.
+
+   You may Convey verbatim copies of the Library in Source Form, provided
+   that you: (a) include a copy of this License and all copyright notices
+   with the Library; (b) keep intact all notices that refer to this
+   License and to the absence of any warranty; (c) give all recipients
+   possession of this License together with the Library; and (d) do not
+   impose any further restrictions on the Library beyond those stated in
+   this License.
+
+   You may Convey a Derivative Work of the Library in Source Form,
+   provided that you: (a) license the entire Derivative Work under this
+   License to every recipient other than an Excluded Party; (b) keep
+   intact all copyright notices and license notices of the Library;
+   (c) cause the Derivative Work to carry prominent notices stating that
+   you modified it and giving the relevant date; (d) Convey the Source
+   Form of the Derivative Work to every recipient; and (e) do not impose
+   any additional terms or restrictions on the Derivative Work except as
+   expressly permitted by this License.
+
+   You may Convey the Library or a Derivative Work in Object Form only if
+   you also Convey the Corresponding Source in one of the following
+   ways: (a) with the Object Form, on a durable physical medium
+   customarily used for software exchange; (b) with a written offer,
+   valid for at least three years, to give any recipient the
+   Corresponding Source for no more than your cost of physically
+   performing the distribution; or (c) if the Object Form is offered by
+   access to a designated place (a network server), offer equivalent
+   access to the Corresponding Source through the same place at no
+   further charge. The Corresponding Source need not include anything
+   that is normally included in the operating system or toolchain under
+   which the Object Form is run.
+
+5. COMBINED WORKS AND APPLICATIONS.
+
+   You may Convey a Combined Work under terms of your choice, provided
+   that you also comply, for the Library, with the terms of this License,
+   and provided that you:
+
+   (a) give prominent notice with each copy of the Combined Work that the
+   Library is used in it and that the Library and its use are covered by
+   this License, and include a copy of this License;
+
+   (b) Convey the Corresponding Source of the Library, including any
+   modifications, under this License;
+
+   (c) if the Combined Work links an Application with the Library,
+   Convey to the recipient, in a form suitable for relinking, the object
+   code and/or source of the Application together with the Source Form of
+   the Library, so that the recipient can modify the Library and relink
+   to produce a modified Combined Work; and
+
+   (d) ensure that the terms under which you Convey the Application
+   permit the recipient to modify the Library and relink, and do not
+   restrict the recipient's rights in the Library under this License.
+
+   You may Convey an Application that uses the Library without including
+   the Library itself, provided that the Application is not otherwise a
+   Derivative Work of the Library and that your terms for the Application
+   do not restrict the rights granted by this License in the Library.
+
+6. ADDITIONAL TERMS.
+
+   You may not add exceptions, additional permissions, or additional
+   restrictions to the Work or any Derivative Work that alter, remove,
+   waive, or circumvent Section 2 or any other term of this License. You
+   may add accurate notices of copyright ownership to your copies.
+
+7. TERMINATION.
+
+   Your rights under this License terminate automatically if you violate
+   this License. If the violation is unintentional and you cure it within
+   30 days of receiving written notice of the violation, your rights are
+   reinstated. Once your rights terminate, they do not revive, except as
+   stated in this Section. A violation of Section 2 may not be cured, and
+   an Excluded Party acquires no rights under this License at any time.
+
+8. DISCLAIMER AND LIMITATION OF LIABILITY.
+
+   THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+   OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT.
+   IN NO EVENT SHALL THE COPYRIGHT HOLDER OR ANY CONTRIBUTOR BE LIABLE TO
+   YOU FOR DAMAGES, INCLUDING ANY GENERAL, SPECIAL, INCIDENTAL, OR
+   CONSEQUENTIAL DAMAGES ARISING OUT OF THE USE OR INABILITY TO USE THE
+   WORK (INCLUDING BUT NOT LIMITED TO LOSS OF DATA OR DATA BEING
+   RENDERED INACCURATE OR LOSSES SUSTAINED BY YOU OR THIRD PARTIES OR A
+   FAILURE OF THE WORK TO OPERATE WITH ANY OTHER WORKS), EVEN IF SUCH
+   HOLDER OR CONTRIBUTOR HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH
+   DAMAGES.
+
+   Some jurisdictions do not allow the exclusion of implied warranties or
+   the limitation of consequential damages; in that case, the provisions
+   of this Section apply to the maximum extent permitted by applicable
+   law.
