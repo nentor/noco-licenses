@@ -243,6 +243,13 @@ by the Apache Software Foundation.
        right is granted to any Excluded Party to the maximum extent permitted
        by law, and all remaining provisions remain in full effect.
 
+   (f) Attribution to Upstream. The structure and wording of this
+       Section 9 are adapted from the MIT + NO CLAUDE License
+       (MITNC-1.0), Copyright (c) 2026 The Shop,
+       https://github.com/the-shop/mitnc, used under the terms of that
+       license, and modified for this collection to support multiple base
+       licenses and independently selectable Excluded Parties.
+
    10. Accepting Warranty or Additional Liability. While redistributing
       the Work or Derivative Works thereof, You may choose to offer,
       and charge a fee for, acceptance of support, warranty, indemnity,

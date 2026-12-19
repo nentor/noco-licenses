@@ -1,10 +1,10 @@
-# No-Claude / No-OpenAI Licenses
+# NOCO — No-Claude / No-OpenAI Licenses
 
 [![License: MIT-NoClaude-OpenAI-1.0](https://img.shields.io/badge/License-MIT--NoClaude--OpenAI--1.0-red.svg)](LICENSE)
 
-**Common open-source licenses with Anthropic and OpenAI carved out.**
+**No Claude. No OpenAI. Any base license.**
 
-This is a collection of widely used licenses — MIT, ISC, BSD, Apache, MPL, GPL, LGPL, AGPL — each extended with a clause that grants no rights to Anthropic, PBC and/or OpenAI. It is based on the [MIT + NO CLAUDE License (`MITNC-1.0`)](https://github.com/the-shop/mitnc) and generalises it in two directions: other base licenses, and OpenAI as an optional second excluded party.
+A template collection of widely used licenses — MIT, ISC, BSD, Apache, MPL, GPL, LGPL, AGPL — each extended with a clause that grants no rights to Anthropic, PBC and/or OpenAI. Download the templates, copy them, generate your own `LICENSE`, and modify them for your project. It is based on the [MIT + NO CLAUDE License (`MITNC-1.0`)](https://github.com/the-shop/mitnc) and generalizes it in two directions: other base licenses, and OpenAI as an optional second excluded party.
 
 Each base license comes in three profiles, so you can exclude one lab or both:
 
@@ -36,10 +36,10 @@ Every cell links to the generated `LICENSE` file. The SPDX identifier inside eac
 
 ### What each variant does to its base
 
-- **MIT, ISC, BSD-2-Clause, BSD-3-Clause** — the base permissions and disclaimer are kept and the licence is restructured into numbered sections: a notice/flow-down condition, the Excluded Parties section (upstream `MITNC-1.0` section 2, adapted), and the disclaimer.
-- **Apache-2.0-based** — adds an `Excluded Party` definition, makes the copyright grant (section 2) and patent grant (section 3) subject to the new Excluded Parties section, and renames the licence. It is **not** the Apache License.
-- **MPL-2.0-based** — adds the exclusion as section 2.8 (a condition of the grants in 2.1), and the licence is renamed under MPL-2.0 section 10.3. It is **not** the MPL. Covered Software is `Incompatible With Secondary Licenses` by definition, so the exclusion cannot be bypassed by distributing under a Secondary License.
-- **GPL-2.0, GPL-3.0, LGPL-2.1, LGPL-3.0, AGPL-3.0-based** — the Free Software Foundation does not permit modifying the text of the GNU licences, and an unmodified GPL with an extra restriction is not GPL anyway. These variants are therefore **original, rewritten licences** that keep the corresponding copyleft mechanism (strong / weak / network), renamed and with the exclusion built into the grant. They are **not** GPL, LGPL, or AGPL, and are **not compatible** with them or with each other's GNU originals: a `GPL-3.0-Based-NoClaude` project cannot absorb ordinary GPL-3.0 code and redistribute, and vice versa.
+- **MIT, ISC, BSD-2-Clause, BSD-3-Clause** — the base permissions and disclaimer are kept and the license is restructured into numbered sections: a notice/flow-down condition, the Excluded Parties section (upstream `MITNC-1.0` section 2, adapted), and the disclaimer.
+- **Apache-2.0-based** — adds an `Excluded Party` definition, makes the copyright grant (section 2) and patent grant (section 3) subject to the new Excluded Parties section, and renames the license. It is **not** the Apache License.
+- **MPL-2.0-based** — adds the exclusion as section 2.8 (a condition of the grants in 2.1), and the license is renamed under MPL-2.0 section 10.3. It is **not** the MPL. Covered Software is `Incompatible With Secondary Licenses` by definition, so the exclusion cannot be bypassed by distributing under a Secondary License.
+- **GPL-2.0, GPL-3.0, LGPL-2.1, LGPL-3.0, AGPL-3.0-based** — the Free Software Foundation does not permit modifying the text of the GNU licenses, and an unmodified GPL with an extra restriction is not GPL anyway. These variants are therefore **original, rewritten licenses** that keep the corresponding copyleft mechanism (strong / weak / network), renamed and with the exclusion built into the grant. They are **not** GPL, LGPL, or AGPL, and are **not compatible** with them or with each other's GNU originals: a `GPL-3.0-Based-NoClaude` project cannot absorb ordinary GPL-3.0 code and redistribute, and vice versa.
 
 ## Applying a license to your project
 
@@ -64,7 +64,7 @@ Or copy the generated file from `licenses/` and edit the `Copyright (c) 2026 The
 
 ### Package metadata
 
-Use the variant's SPDX identifier (`LicenseRef-...` — the `LicenseRef-` prefix is required for custom licences):
+Use the variant's SPDX identifier (`LicenseRef-...` — the `LicenseRef-` prefix is required for custom licenses):
 
 | Ecosystem | Where | Value |
 |---|---|---|
@@ -93,7 +93,7 @@ Everything is generated from the files in `clauses/` and `templates/`:
 | `clauses/anthropic/names.txt`, `clauses/openai/names.txt` | Product/model/crawler names listed in the automated-systems sub-paragraph |
 | `clauses/anthropic/crawlers.txt`, `clauses/openai/crawlers.txt` | User-agent tokens used in the `robots.txt` snippets |
 | `clauses/reservation.txt` | Shared Excluded Parties clause body (uses, pass-through, termination, not-anti-AI paragraph) |
-| `templates/` | The base licence bodies with `{{placeholders}}` |
+| `templates/` | The base license bodies with `{{placeholders}}` |
 
 Edit the clause files, then regenerate and verify:
 
@@ -106,30 +106,36 @@ To change the default holder or year baked into the committed files, update `DEF
 
 ## Important notes
 
-- **Source-available, not open source.** Because the Open Source Definition forbids restricting rights by person or group (OSD §5), none of these licences are OSI-approved open source or FSF Free Software. GitHub will show them as `Other`. Linux distributions, some package registries, and many corporate OSS policies will reject them.
-- **Only license what you own.** Apply these licences only to work whose copyright you hold or are authorised to license. If a project has outside contributors, you need their agreement (e.g. a CLA or relicensing permission). Never strip upstream MIT, Apache, BSD, or GPL notices from third-party code.
-- **Copyleft caveats.** The GPL/LGPL/AGPL-based files are new copyleft licences, not the GNU licences. They are incompatible with the GNU originals, have never been tested in court, and are not eligible for the usual copyleft interoperability assumptions.
-- **What the exclusion can and cannot do.** It is a contractual limitation and an express TDM opt-out (including under Article 4(3) of EU Directive 2019/790). It binds licensees; it cannot bind a party that never accepted the licence, and a public GitHub repository can still be viewed and forked by anyone under GitHub's Terms of Service. It is a signal and a reservation of rights, not a technical access control.
-- **Not legal advice.** These licences are provided as-is, with no warranty and no legal representation. Consult qualified counsel for your jurisdiction.
+- **Source-available, not open source.** Because the Open Source Definition forbids restricting rights by person or group (OSD §5), none of these licenses are OSI-approved open source or FSF Free Software. GitHub will show them as `Other`. Linux distributions, some package registries, and many corporate OSS policies will reject them.
+- **Only license what you own.** Apply these licenses only to work whose copyright you hold or are authorized to license. If a project has outside contributors, you need their agreement (e.g. a CLA or relicensing permission). Never strip upstream MIT, Apache, BSD, or GPL notices from third-party code.
+- **Copyleft caveats.** The GPL/LGPL/AGPL-based files are new copyleft licenses, not the GNU licenses. They are incompatible with the GNU originals, have never been tested in court, and are not eligible for the usual copyleft interoperability assumptions.
+- **What the exclusion can and cannot do.** It is a contractual limitation and an express TDM opt-out (including under Article 4(3) of EU Directive 2019/790). It binds licensees; it cannot bind a party that never accepted the license, and a public GitHub repository can still be viewed and forked by anyone under GitHub's Terms of Service. It is a signal and a reservation of rights, not a technical access control.
+- **Not legal advice.** These licenses are provided as-is, with no warranty and no legal representation. Consult qualified counsel for your jurisdiction.
 
 ## Repository layout
 
 ```
-LICENSE                      this repository's own licence (MIT-NoClaude-OpenAI-1.0)
-NOTICE                       attribution for the adapted clause
+LICENSE                      this repository's own license (MIT-NoClaude-OpenAI-1.0)
+NOTICE                       attribution summary for adapted and reused works
+CREDITS.md                   full credits, sources, and list of changes
+third_party/MITNC-1.0/       verbatim copy of the upstream MITNC-1.0 license
 clauses/                     single source of truth for the exclusion text
   reservation.txt            shared clause body
   anthropic/  openai/        entities, names, crawler tokens per lab
   robots.txt.tmpl            robots.txt snippet template
-templates/                   base licence bodies + copyleft texts
-scripts/build.py             generator, single-licence exporter, --check
-licenses/<base>/<profile>/LICENSE   33 generated licences
+templates/                   base license bodies + copyleft texts
+scripts/build.py             generator, single-license exporter, --check
+licenses/<base>/<profile>/LICENSE   33 generated licenses
 robots/<profile>.txt         generated robots.txt snippets
 .github/workflows/verify.yml CI runs scripts/build.py --check
 ```
 
 ## Credits
 
-The Excluded Parties clause and the overall approach are adapted from the [MIT + NO CLAUDE License (`MITNC-1.0`)](https://github.com/the-shop/mitnc) by The Shop, used under the terms of that licence. See [NOTICE](NOTICE).
+- **Idea and exclusion clause** — adapted from the [MIT + NO CLAUDE License (`MITNC-1.0`)](https://github.com/the-shop/mitnc) by [The Shop](https://github.com/the-shop), Copyright (c) 2026 The Shop, used under the terms of `MITNC-1.0`. A verbatim copy is kept at [third_party/MITNC-1.0/LICENSE](third_party/MITNC-1.0/LICENSE), and every generated license carries an attribution paragraph in its Excluded Parties section. Changes: generalized to eleven base licenses, OpenAI added as an optional second Excluded Party, Anthropic and OpenAI exclusions made independently selectable, clause extended and reworded.
+- **Base license texts** — MIT License, ISC License, BSD 2-Clause and 3-Clause Licenses, Apache License 2.0 (Apache Software Foundation), Mozilla Public License 2.0 (Mozilla Foundation), GNU GPL v2/v3, LGPL v2.1/v3 and AGPL v3 (Free Software Foundation, Inc.). Exact sources, copyright lines, and what was changed for each are listed in [CREDITS.md](CREDITS.md).
+- None of the Apache-2.0-, MPL-2.0-, or GNU-based variants are the original license, and none is affiliated with or endorsed by the Apache Software Foundation, the Mozilla Foundation, or the Free Software Foundation.
+
+See [CREDITS.md](CREDITS.md) for the full credits and [NOTICE](NOTICE) for the attribution summary.
 
 This repository's own files are licensed under `MIT-NoClaude-OpenAI-1.0` (see [LICENSE](LICENSE)).
